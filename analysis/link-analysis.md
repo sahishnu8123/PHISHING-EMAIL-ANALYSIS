@@ -13,7 +13,7 @@ The same URL was used for:
 
 ## Domain Investigation
 
-I checked the domain using WHOIS 
+I checked the domain using WHOIS and using DIG I checked for DNS it shows NXDOMAIN(Domain does not exist in DNS)
 
 ## Observations
 
